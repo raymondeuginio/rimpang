@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RIMPANG · Dashboard Analitik Meteorologi dan Panen Jahe</title>
+  <link rel="icon" href="img/rimpang-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar"></header>
+
+<main class="kolom">
+  <section class="hero hero-logo">
+    <h1><img src="img/rimpang-logo-gelap.svg" alt="rimpang."></h1>
+    <p class="tagline">Dashboard Analitik Meteorologi dan Panen Jahe</p>
+    <p>Kelompokkan kabupaten/kota penghasil jahe di Indonesia berdasarkan pola meteorologi dan hasil panennya,
+      lalu lihat relasi statistik antara kondisi meteorologi dengan produksi dan luas panen jahe.</p>
+    <div class="flex">
+      <a class="tombol" href="clustering.html">Mulai Clustering →</a>
+      <a class="tombol garis" href="regression.html">Lihat Regresi Panel</a>
+    </div>
+  </section>
+
+  <div class="baris tiga langkah">
+    <div class="kartu"><div class="nomor">1</div><h3>Data</h3>
+      <p>Lihat data panel (1 baris = 1 kabupaten-tahun) dan data wide per tahun, atau unggah data sendiri.</p>
+      <a class="tombol garis kecil" href="data.html">Buka</a></div>
+    <div class="kartu"><div class="nomor">2</div><h3>Clustering GMM</h3>
+      <p>Pilih fitur dan K, lihat peta klaster, nilai BIC/Silhouette/DBI, observasi, dan tren tahunan tiap klaster.</p>
+      <a class="tombol garis kecil" href="clustering.html">Buka</a></div>
+    <div class="kartu"><div class="nomor">3</div><h3>Regresi Panel</h3>
+      <p>FEM dan REM dipilih dengan uji Hausman untuk 14 pasangan, nasional atau per klaster, lengkap dengan cara bacanya.</p>
+      <a class="tombol garis kecil" href="regression.html">Buka</a></div>
+  </div>
+
+</main>
+
+<script src="js/common.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regresi Panel | RIMPANG</title>
+  <link rel="icon" href="img/rimpang-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar"></header>
+
+<main class="tata">
+  <aside class="kartu panel-param">
+    <h2>Parameter Regresi</h2>
+    <div class="grup-label">Cakupan</div>
+    <div class="toggle" id="mode">
+      <button data-mode="nasional" class="aktif">Nasional</button>
+      <button data-mode="klaster">Per Klaster</button>
+    </div>
+    <p class="catatan" id="ket-mode"></p>
+    <button class="tombol penuh" id="btn-jalankan">Jalankan Regresi</button>
+    <div class="status" id="status"></div>
+  </aside>
+
+  <section class="kolom">
+    <div class="kartu">
+      <h2>Hasil FEM, REM, dan Uji Hausman</h2>
+      <p class="sub">Koefisien dalam satuan asli. Angka tebal = model yang terpilih. Klik baris untuk melihat penjelasannya.</p>
+      <div class="kotak-info" id="info-klaster" hidden style="margin:0 0 12px"></div>
+      <div class="tab besar" id="tombol-klaster"></div>
+      <div class="tabel-bungkus"><table id="tabel"></table></div>
+    </div>
+
+    <div class="kartu">
+      <h2 id="judul-detail">Penjelasan</h2>
+      <p class="sub">Klik salah satu baris tabel untuk mengganti penjelasan.</p>
+      <h3>Model terpilih</h3>
+      <div class="tafsiran" id="d-model">–</div>
+      <h3 style="margin-top:14px">Koefisien dan arah</h3>
+      <div class="tafsiran" id="d-koefisien">–</div>
+      <h3 style="margin-top:14px">Signifikan?</h3>
+      <div class="tafsiran" id="d-signifikan">–</div>
+      <h3 style="margin-top:14px">Cara baca</h3>
+      <div class="tafsiran" id="d-cara-baca">–</div>
+    </div>
+  </section>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/regression.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data | RIMPANG</title>
+  <link rel="icon" href="img/rimpang-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar"></header>
+
+<main class="kolom">
+  <div class="baris empat">
+    <div class="metrik"><div class="nama">Kabupaten/kota</div><div class="nilai" id="m-kab">–</div></div>
+    <div class="metrik"><div class="nama">Provinsi</div><div class="nilai" id="m-prov">–</div></div>
+    <div class="metrik"><div class="nama">Observasi panel</div><div class="nilai" id="m-obs">–</div><div class="ket" id="m-tahun"></div></div>
+    <div class="metrik"><div class="nama">Kolom data wide</div><div class="nilai" id="m-wide">–</div><div class="ket">9 variabel × jumlah tahun</div></div>
+  </div>
+
+  <div class="kartu">
+    <h2>Unggah Data Sendiri</h2>
+    <p class="sub">Sedang dipakai: <b id="sumber">–</b>. Format: .xlsx / .csv maksimal 20 MB, 1 baris = 1 kabupaten-tahun,
+      kolom sama seperti template, semua kabupaten punya tahun yang sama, tidak boleh ada nilai kosong (nilai 0 boleh). Minimal 100 kabupaten/kota. Petunjuk lengkap ada di template.<br>
+      Data unggahan hanya disimpan sementara di memori server (tidak disimpan ke file), hanya terlihat oleh Anda
+      (dipisah per pengunjung), dan hilang saat server dimatikan atau saat menekan "Kembali ke data default".</p>
+    <div class="flex">
+      <input type="file" id="file" accept=".xlsx,.xls,.csv">
+      <button class="tombol kecil" id="btn-upload">Unggah &amp; pakai</button>
+      <button class="tombol garis kecil" id="btn-reset">Kembali ke data default</button>
+      <a class="tombol garis kecil" href="/api/data/template">⬇ Unduh template</a>
+    </div>
+    <div class="status" id="status"></div>
+  </div>
+
+  <div class="kartu">
+    <div class="kepala-kartu">
+      <div class="tab besar" id="tab" style="margin:0">
+        <button data-jenis="panel" class="aktif">Data panel (regresi)</button>
+        <button data-jenis="wide">Data wide per tahun (clustering)</button>
+      </div>
+      <input type="search" class="mini-select" id="cari" placeholder="Cari kabupaten/provinsi…" style="width:240px">
+    </div>
+    <p class="sub" id="ket-tabel" style="margin-top:10px"></p>
+    <div class="tabel-tinggi"><table id="tabel"></table></div>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+</body>
+</html>

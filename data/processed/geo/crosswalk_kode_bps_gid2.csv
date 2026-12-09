@@ -1,0 +1,517 @@
+kode_bps,provinsi,nama_kab,gid2,cara
+1101,Aceh,Kab. Simeulue,IDN.1.22_1,nama+tipe
+1102,Aceh,Kab. Aceh Singkil,IDN.1.6_1,nama+tipe
+1103,Aceh,Kab. Aceh Selatan,IDN.1.5_1,nama+tipe
+1104,Aceh,Kab. Aceh Tenggara,IDN.1.9_1,nama+tipe
+1105,Aceh,Kab. Aceh Timur,IDN.1.10_1,nama+tipe
+1106,Aceh,Kab. Aceh Tengah,IDN.1.8_1,nama+tipe
+1107,Aceh,Kab. Aceh Barat,IDN.1.2_1,nama+tipe
+1108,Aceh,Kab. Aceh Besar,IDN.1.3_1,nama+tipe
+1109,Aceh,Kab. Aceh Pidie,IDN.1.20_1,manual
+1110,Aceh,Kab. Bireun,IDN.1.14_1,manual
+1111,Aceh,Kab. Aceh Utara,IDN.1.11_1,nama+tipe
+1112,Aceh,Kab. Aceh Barat Daya,IDN.1.1_1,nama+tipe
+1113,Aceh,Kab. Gayo Lues,IDN.1.15_1,nama+tipe
+1114,Aceh,Kab. Aceh Tamiang,IDN.1.7_1,nama+tipe
+1115,Aceh,Kab. Aceh Jaya,IDN.1.4_1,nama+tipe
+1116,Aceh,Kab. Nagan Raya,IDN.1.18_1,nama+tipe
+1117,Aceh,Kab. Bener Meriah,IDN.1.13_1,nama+tipe
+1118,Aceh,Kab. Pidie Jaya,IDN.1.19_1,nama+tipe
+1171,Aceh,Kota Banda Aceh,IDN.1.12_1,nama+tipe
+1172,Aceh,Kota Sabang,IDN.1.21_1,nama+tipe
+1173,Aceh,Kota Lhokseumawe,IDN.1.17_1,nama+tipe
+1174,Aceh,Kota Langsa,IDN.1.16_1,nama+tipe
+1175,Aceh,Kota Subulussalam,IDN.1.23_1,nama+tipe
+1201,Sumatera Utara,Kab. Nias,IDN.32.20_1,nama+tipe
+1202,Sumatera Utara,Kab. Mandailing Natal,IDN.32.16_1,nama+tipe
+1203,Sumatera Utara,Kab. Tapanuli Selatan,IDN.32.30_1,nama+tipe
+1204,Sumatera Utara,Kab. Tapanuli Tengah,IDN.32.31_1,nama+tipe
+1205,Sumatera Utara,Kab. Tapanuli Utara,IDN.32.32_1,nama+tipe
+1206,Sumatera Utara,Kab. Toba Samosir,IDN.32.34_1,nama+tipe
+1207,Sumatera Utara,Kab. Labuhan Batu,IDN.32.13_1,nama+tipe
+1208,Sumatera Utara,Kab. Asahan,IDN.32.1_1,nama+tipe
+1209,Sumatera Utara,Kab. Simalungun,IDN.32.29_1,nama+tipe
+1210,Sumatera Utara,Kab. Dairi,IDN.32.3_1,nama+tipe
+1211,Sumatera Utara,Kab. Karo,IDN.32.7_1,nama+tipe
+1212,Sumatera Utara,Kab. Deli Serdang,IDN.32.4_1,nama+tipe
+1213,Sumatera Utara,Kab. Langkat,IDN.32.15_1,nama+tipe
+1214,Sumatera Utara,Kab. Nias Selatan,IDN.32.18_1,nama+tipe
+1215,Sumatera Utara,Kab. Humbang Hasundutan,IDN.32.6_1,nama+tipe
+1216,Sumatera Utara,Kab. PakPak Bharat,IDN.32.24_1,manual
+1217,Sumatera Utara,Kab. Serdang Bedagai,IDN.32.27_1,nama+tipe
+1218,Sumatera Utara,Kab. Samosir,IDN.32.26_1,nama+tipe
+1219,Sumatera Utara,Kab. Batubara,IDN.32.2_1,nama+tipe
+1220,Sumatera Utara,Kab. Padang Lawas Utara,IDN.32.21_1,nama+tipe
+1221,Sumatera Utara,Kab. Padang Lawas,IDN.32.22_1,nama+tipe
+1222,Sumatera Utara,Kab. Labuhan Batu Selatan,IDN.32.11_1,nama+tipe
+1223,Sumatera Utara,Kab. Labuhan Batu Utara,IDN.32.12_1,nama+tipe
+1224,Sumatera Utara,Kab. Nias Utara,IDN.32.19_1,nama+tipe
+1225,Sumatera Utara,Kab. Nias Barat,IDN.32.17_1,nama+tipe
+1271,Sumatera Utara,Kota Sibolga,IDN.32.28_1,nama+tipe
+1272,Sumatera Utara,Kota Tanjung Balai,IDN.32.10_1,nama+tipe
+1273,Sumatera Utara,Kota Pematang Siantar,IDN.32.25_1,nama+tipe
+1274,Sumatera Utara,Kota Tebing Tinggi,IDN.32.33_1,nama+tipe
+1275,Sumatera Utara,Kota Medan,IDN.32.9_1,nama+tipe
+1276,Sumatera Utara,Kota Binjai,IDN.32.8_1,nama+tipe
+1277,Sumatera Utara,Kota Padang Sidimpuan,IDN.32.23_1,nama+tipe
+1278,Sumatera Utara,Kota Gunung Sitoli,IDN.32.5_1,nama+tipe
+1301,Sumatera Barat,Kab. Kepulauan Mentawai,IDN.30.5_1,nama+tipe
+1302,Sumatera Barat,Kab. Pesisir Selatan,IDN.30.15_1,nama+tipe
+1303,Sumatera Barat,Kab. Solok,IDN.30.19_1,nama+tipe
+1304,Sumatera Barat,Kab. Sijunjung,IDN.30.17_1,nama+tipe
+1305,Sumatera Barat,Kab. Tanah Datar,IDN.30.20_1,nama+tipe
+1306,Sumatera Barat,Kab. Padang Pariaman,IDN.30.9_1,nama+tipe
+1307,Sumatera Barat,Kab. Agam,IDN.30.1_1,nama+tipe
+1308,Sumatera Barat,Kab. Lima Puluh Kota,IDN.30.7_1,nama+tipe
+1309,Sumatera Barat,Kab. Pasaman,IDN.30.13_1,nama+tipe
+1310,Sumatera Barat,Kab. Solok Selatan,IDN.30.18_1,nama+tipe
+1311,Sumatera Barat,Kab. Dharmas Raya,IDN.30.4_1,nama+tipe
+1312,Sumatera Barat,Kab. Pasaman Barat,IDN.30.12_1,nama+tipe
+1371,Sumatera Barat,Kota Padang,IDN.30.10_1,nama+tipe
+1372,Sumatera Barat,Kota Solok,IDN.30.6_1,nama+tipe
+1373,Sumatera Barat,Kota Sawah Lunto,IDN.30.16_1,nama+tipe
+1374,Sumatera Barat,Kota Padang Panjang,IDN.30.8_1,nama+tipe
+1375,Sumatera Barat,Kota Bukit Tinggi,IDN.30.2_1,nama+tipe
+1376,Sumatera Barat,Kota Payakumbuh,IDN.30.14_1,nama+tipe
+1377,Sumatera Barat,Kota Pariaman,IDN.30.11_1,nama+tipe
+1401,Riau,Kab. Kuantan Singingi,IDN.24.7_1,nama+tipe
+1402,Riau,Kab. Indragiri Hulu,IDN.24.4_1,nama+tipe
+1403,Riau,Kab. Indragiri Hilir,IDN.24.3_1,nama+tipe
+1404,Riau,Kab. Pelalawan,IDN.24.9_1,nama+tipe
+1405,Riau,Kab. Siak,IDN.24.12_1,nama+tipe
+1406,Riau,Kab. Kampar,IDN.24.5_1,nama+tipe
+1407,Riau,Kab. Rokan Hulu,IDN.24.11_1,nama+tipe
+1408,Riau,Kab. Bengkalis,IDN.24.1_1,nama+tipe
+1409,Riau,Kab. Rokan Hilir,IDN.24.10_1,nama+tipe
+1410,Riau,Kab. Kepulauan Meranti,IDN.24.6_1,nama+tipe
+1471,Riau,Kota Pekanbaru,IDN.24.8_1,nama+tipe
+1473,Riau,Kota Dumai,IDN.24.2_1,nama+tipe
+1501,Jambi,Kab. Kerinci,IDN.8.4_1,nama+tipe
+1502,Jambi,Kab. Merangin,IDN.8.5_1,nama+tipe
+1503,Jambi,Kab. Sarolangun,IDN.8.7_1,nama+tipe
+1504,Jambi,kab. Batang Hari,IDN.8.1_1,nama+tipe
+1505,Jambi,Kab. Muaro Jambi,IDN.8.6_1,nama+tipe
+1506,Jambi,Kab. Tanjung Jabung Timur,IDN.8.10_1,manual
+1507,Jambi,Kab. Tanjung Jabung Barat,IDN.8.9_1,manual
+1508,Jambi,Kab. Tebo,IDN.8.11_1,nama+tipe
+1509,Jambi,Kab. Bungo,IDN.8.2_1,nama+tipe
+1571,Jambi,Kota Jambi,IDN.8.3_1,nama+tipe
+1572,Jambi,Kota Sungai Penuh,IDN.8.8_1,nama+tipe
+1601,Sumatera Selatan,Kab. Ogan Komering Ulu,IDN.31.12_1,nama+tipe
+1602,Sumatera Selatan,Kab. Ogan Komering Ilir,IDN.31.9_1,nama+tipe
+1603,Sumatera Selatan,Kab. Muara Enim,IDN.31.5_1,nama+tipe
+1604,Sumatera Selatan,Kab. Lahat,IDN.31.3_1,nama+tipe
+1605,Sumatera Selatan,Kab. Musi Rawas,IDN.31.7_1,nama+tipe
+1606,Sumatera Selatan,Kab. Musi Banyu Asin,IDN.31.6_1,nama+tipe
+1607,Sumatera Selatan,Kab. Banyu Asin,IDN.31.1_1,nama+tipe
+1608,Sumatera Selatan,Kab. OKU Selatan,IDN.31.10_1,manual
+1609,Sumatera Selatan,Kab. OKU Timur,IDN.31.11_1,manual
+1610,Sumatera Selatan,Kab. Ogan Ilir,IDN.31.8_1,nama+tipe
+1611,Sumatera Selatan,Kab. Empat Lawang,IDN.31.2_1,nama+tipe
+1612,Sumatera Selatan,Kab. Penukal Abab Lematang Ilir,,
+1613,Sumatera Selatan,Kab. Musi Rawas Utara,,
+1671,Sumatera Selatan,Kota Palembang,IDN.31.14_1,nama+tipe
+1672,Sumatera Selatan,Kota Prabumulih,IDN.31.15_1,nama+tipe
+1673,Sumatera Selatan,Kota Pagaralam,IDN.31.13_1,nama+tipe
+1674,Sumatera Selatan,Kota Lubuk Linggau,IDN.31.4_1,nama+tipe
+1701,Bengkulu,Kab. Bengkulu Selatan,IDN.5.1_1,nama+tipe
+1702,Bengkulu,Kab. Rejang Lebong,IDN.5.9_1,nama+tipe
+1703,Bengkulu,Kab. Bengkulu Utara,IDN.5.3_1,nama+tipe
+1704,Bengkulu,Kab. Kaur,IDN.5.5_1,nama+tipe
+1705,Bengkulu,Kab. Seluma,IDN.5.10_1,nama+tipe
+1706,Bengkulu,Kab. Muko Muko,IDN.5.8_1,nama+tipe
+1707,Bengkulu,Kab. Lebong,IDN.5.7_1,nama+tipe
+1708,Bengkulu,Kab. Kepahiang,IDN.5.6_1,nama+tipe
+1709,Bengkulu,Kab. Bengkulu Tengah,IDN.5.2_1,nama+tipe
+1771,Bengkulu,Kota Bengkulu,IDN.5.4_1,nama+tipe
+1801,Lampung,Kab. Lampung Barat,IDN.17.2_1,nama+tipe
+1802,Lampung,Kab. Tanggamus,IDN.17.11_1,nama+tipe
+1803,Lampung,Kab. Lampung Selatan,IDN.17.3_1,nama+tipe
+1804,Lampung,Kab. Lampung Timur,IDN.17.5_1,nama+tipe
+1805,Lampung,Kab. Lampung Tengah,IDN.17.4_1,nama+tipe
+1806,Lampung,Kab. Lampung Utara,IDN.17.6_1,nama+tipe
+1807,Lampung,Kab. Way Kanan,IDN.17.14_1,nama+tipe
+1808,Lampung,Kab. Tulang Bawang,IDN.17.13_1,nama+tipe
+1809,Lampung,Kab. Pesawaran,IDN.17.9_1,nama+tipe
+1810,Lampung,Kab. Pringsewu,IDN.17.10_1,nama+tipe
+1811,Lampung,Kab. Mesuji,IDN.17.7_1,nama+tipe
+1812,Lampung,Kab. Tulang Bawang Barat,IDN.17.12_1,nama+tipe
+1813,Lampung,Kab. Pesisir Barat,,
+1871,Lampung,Kota Bandar Lampung,IDN.17.1_1,nama+tipe
+1872,Lampung,Kota Metro,IDN.17.8_1,nama+tipe
+1901,Kepulauan Bangka Belitung,Kab. Bangka,IDN.3.4_1,nama+tipe
+1902,Kepulauan Bangka Belitung,Kab. Belitung,IDN.3.6_1,nama+tipe
+1903,Kepulauan Bangka Belitung,Kab. Bangka Barat,IDN.3.1_1,nama+tipe
+1904,Kepulauan Bangka Belitung,Kab. Bangka Tengah,IDN.3.3_1,nama+tipe
+1905,Kepulauan Bangka Belitung,Kab. Bangka Selatan,IDN.3.2_1,nama+tipe
+1906,Kepulauan Bangka Belitung,Kab. Belitung Timur,IDN.3.5_1,nama+tipe
+1971,Kepulauan Bangka Belitung,Kota Pangkal Pinang,IDN.3.7_1,nama+tipe
+2101,Kepulauan Riau,Kab. Karimun,IDN.16.3_1,nama+tipe
+2102,Kepulauan Riau,Kab. Bintan,IDN.16.2_1,nama+tipe
+2103,Kepulauan Riau,Kab. Natuna,IDN.16.6_1,nama+tipe
+2104,Kepulauan Riau,Kab. Lingga,IDN.16.5_1,nama+tipe
+2105,Kepulauan Riau,Kab. Kepulauan Anambas,IDN.16.4_1,nama+tipe
+2171,Kepulauan Riau,Kota Batam,IDN.16.1_1,nama+tipe
+2172,Kepulauan Riau,Kota Tanjung Pinang,IDN.16.7_1,nama+tipe
+3101,Daerah Khusus Ibukota Jakarta,Kab. Kepulauan Seribu,IDN.7.6_1,nama+tipe
+3171,Daerah Khusus Ibukota Jakarta,Kota Jakarta Selatan,IDN.7.3_1,nama+tipe
+3172,Daerah Khusus Ibukota Jakarta,Kota Jakarta Timur,IDN.7.4_1,nama+tipe
+3173,Daerah Khusus Ibukota Jakarta,Kota Jakarta Pusat,IDN.7.2_1,nama+tipe
+3174,Daerah Khusus Ibukota Jakarta,Kota Jakarta Barat,IDN.7.1_1,nama+tipe
+3175,Daerah Khusus Ibukota Jakarta,Kota Jakarta Utara,IDN.7.5_1,nama+tipe
+3201,Jawa Barat,Kab. Bogor,IDN.9.5_1,nama+tipe
+3202,Jawa Barat,Kab. Sukabumi,IDN.9.24_1,nama+tipe
+3203,Jawa Barat,Kab. Cianjur,IDN.9.7_1,nama+tipe
+3204,Jawa Barat,Kab. Bandung,IDN.9.2_1,nama+tipe
+3205,Jawa Barat,Kab. Garut,IDN.9.11_1,nama+tipe
+3206,Jawa Barat,Kab. Tasikmalaya,IDN.9.26_1,nama+tipe
+3207,Jawa Barat,Kab. Ciamis,IDN.9.6_1,nama+tipe
+3208,Jawa Barat,Kab. Kuningan,IDN.9.20_1,nama+tipe
+3209,Jawa Barat,Kab. Cirebon,IDN.9.9_1,nama+tipe
+3210,Jawa Barat,Kab. Majalengka,IDN.9.21_1,nama+tipe
+3211,Jawa Barat,Kab. Sumedang,IDN.9.25_1,nama+tipe
+3212,Jawa Barat,Kab. Indramayu,IDN.9.12_1,nama+tipe
+3213,Jawa Barat,Kab. Subang,IDN.9.23_1,nama+tipe
+3214,Jawa Barat,Kab. Purwakarta,IDN.9.22_1,nama+tipe
+3215,Jawa Barat,Kab. Karawang,IDN.9.13_1,nama+tipe
+3216,Jawa Barat,Kab. Bekasi,IDN.9.4_1,nama+tipe
+3217,Jawa Barat,Kab. Bandung Barat,IDN.9.1_1,nama+tipe
+3218,Jawa Barat,Kab. Pangandaran,,
+3271,Jawa Barat,Kota Bogor,IDN.9.16_1,nama+tipe
+3272,Jawa Barat,Kota Sukabumi,IDN.9.18_1,nama+tipe
+3273,Jawa Barat,Kota Bandung,IDN.9.14_1,nama+tipe
+3274,Jawa Barat,Kota Cirebon,IDN.9.17_1,nama+tipe
+3275,Jawa Barat,Kota Bekasi,IDN.9.15_1,nama+tipe
+3276,Jawa Barat,Kota Depok,IDN.9.10_1,nama+tipe
+3277,Jawa Barat,Kota Cimahi,IDN.9.8_1,nama+tipe
+3278,Jawa Barat,Kota Tasikmalaya,IDN.9.19_1,nama+tipe
+3279,Jawa Barat,Kota Banjar,IDN.9.3_1,nama+tipe
+3301,Jawa Tengah,Kab. Cilacap,IDN.10.7_1,nama+tipe
+3302,Jawa Tengah,Kab. Banyumas,IDN.10.2_1,nama+tipe
+3303,Jawa Tengah,Kab. Purbalingga,IDN.10.24_1,nama+tipe
+3304,Jawa Tengah,Kab. Banjarnegara,IDN.10.1_1,nama+tipe
+3305,Jawa Tengah,Kab. Kebumen,IDN.10.12_1,nama+tipe
+3306,Jawa Tengah,Kab. Purworejo,IDN.10.25_1,nama+tipe
+3307,Jawa Tengah,Kab. Wonosobo,IDN.10.36_1,nama+tipe
+3308,Jawa Tengah,Kab. Magelang,IDN.10.20_1,nama+tipe
+3309,Jawa Tengah,Kab. Boyolali,IDN.10.5_1,nama+tipe
+3310,Jawa Tengah,Kab. Klaten,IDN.10.14_1,nama+tipe
+3311,Jawa Tengah,Kab. Sukoharjo,IDN.10.30_1,nama+tipe
+3312,Jawa Tengah,Kab. Wonogiri,IDN.10.35_1,nama+tipe
+3313,Jawa Tengah,Kab. Karanganyar,IDN.10.11_1,nama+tipe
+3314,Jawa Tengah,Kab. Sragen,IDN.10.29_1,nama+tipe
+3315,Jawa Tengah,Kab. Grobogan,IDN.10.9_1,nama+tipe
+3316,Jawa Tengah,Kab. Blora,IDN.10.4_1,nama+tipe
+3317,Jawa Tengah,Kab. Rembang,IDN.10.26_1,nama+tipe
+3318,Jawa Tengah,Kab. Pati,IDN.10.21_1,nama+tipe
+3319,Jawa Tengah,Kab. Kudus,IDN.10.19_1,nama+tipe
+3320,Jawa Tengah,Kab. Jepara,IDN.10.10_1,nama+tipe
+3321,Jawa Tengah,Kab. Demak,IDN.10.8_1,nama+tipe
+3322,Jawa Tengah,Kab. Semarang,IDN.10.28_1,nama+tipe
+3323,Jawa Tengah,Kab. Temanggung,IDN.10.33_1,nama+tipe
+3324,Jawa Tengah,Kab. Kendal,IDN.10.13_1,nama+tipe
+3325,Jawa Tengah,Kab. Batang,IDN.10.3_1,nama+tipe
+3326,Jawa Tengah,Kab. Pekalongan,IDN.10.22_1,nama+tipe
+3327,Jawa Tengah,Kab. Pemalang,IDN.10.23_1,nama+tipe
+3328,Jawa Tengah,Kab. Tegal,IDN.10.32_1,nama+tipe
+3329,Jawa Tengah,Kab. Brebes,IDN.10.6_1,nama+tipe
+3371,Jawa Tengah,Kota Magelang,IDN.10.15_1,nama+tipe
+3372,Jawa Tengah,Kota Surakarta,IDN.10.31_1,nama+tipe
+3373,Jawa Tengah,Kota Salatiga,IDN.10.27_1,nama+tipe
+3374,Jawa Tengah,Kota Semarang,IDN.10.17_1,nama+tipe
+3375,Jawa Tengah,Kota Pekalongan,IDN.10.16_1,nama+tipe
+3376,Jawa Tengah,Kota Tegal,IDN.10.18_1,nama+tipe
+3401,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,IDN.33.4_1,nama+tipe
+3402,Daerah Istimewa Yogyakarta,Kab. Bantul,IDN.33.1_1,nama+tipe
+3403,Daerah Istimewa Yogyakarta,Kab. Gunung Kidul,IDN.33.2_1,nama+tipe
+3404,Daerah Istimewa Yogyakarta,Kab. Sleman,IDN.33.5_1,nama+tipe
+3471,Daerah Istimewa Yogyakarta,Kota Yogyakarta,IDN.33.3_1,nama+tipe
+3501,Jawa Timur,Kab. Pacitan,IDN.11.26_1,nama+tipe
+3502,Jawa Timur,Kab. Ponorogo,IDN.11.29_1,nama+tipe
+3503,Jawa Timur,Kab. Trenggalek,IDN.11.36_1,nama+tipe
+3504,Jawa Timur,Kab. Tulungagung,IDN.11.38_1,nama+tipe
+3505,Jawa Timur,Kab. Blitar,IDN.11.4_1,nama+tipe
+3506,Jawa Timur,Kab. Kediri,IDN.11.10_1,nama+tipe
+3507,Jawa Timur,Kab. Malang,IDN.11.22_1,nama+tipe
+3508,Jawa Timur,Kab. Lumajang,IDN.11.19_1,nama+tipe
+3509,Jawa Timur,Kab. Jember,IDN.11.8_1,nama+tipe
+3510,Jawa Timur,Kab. Banyuwangi,IDN.11.2_1,nama+tipe
+3511,Jawa Timur,Kab. Bondowoso,IDN.11.6_1,nama+tipe
+3512,Jawa Timur,Kab. Situbondo,IDN.11.33_1,nama+tipe
+3513,Jawa Timur,Kab. Probolinggo,IDN.11.30_1,nama+tipe
+3514,Jawa Timur,Kab. Pasuruan,IDN.11.28_1,nama+tipe
+3515,Jawa Timur,Kab. Sidoarjo,IDN.11.32_1,nama+tipe
+3516,Jawa Timur,Kab. Mojokerto,IDN.11.23_1,nama+tipe
+3517,Jawa Timur,Kab. Jombang,IDN.11.9_1,nama+tipe
+3518,Jawa Timur,Kab. Nganjuk,IDN.11.24_1,nama+tipe
+3519,Jawa Timur,Kab. Madiun,IDN.11.20_1,nama+tipe
+3520,Jawa Timur,Kab. Magetan,IDN.11.21_1,nama+tipe
+3521,Jawa Timur,Kab. Ngawi,IDN.11.25_1,nama+tipe
+3522,Jawa Timur,Kab. Bojonegoro,IDN.11.5_1,nama+tipe
+3523,Jawa Timur,Kab. Tuban,IDN.11.37_1,nama+tipe
+3524,Jawa Timur,Kab. Lamongan,IDN.11.18_1,nama+tipe
+3525,Jawa Timur,Kab. Gresik,IDN.11.7_1,nama+tipe
+3526,Jawa Timur,Kab. Bangkalan,IDN.11.1_1,nama+tipe
+3527,Jawa Timur,Kab. Sampang,IDN.11.31_1,nama+tipe
+3528,Jawa Timur,Kab. Pamekasan,IDN.11.27_1,nama+tipe
+3529,Jawa Timur,Kab. Sumenep,IDN.11.34_1,nama+tipe
+3571,Jawa Timur,Kota Kediri,IDN.11.12_1,nama+tipe
+3572,Jawa Timur,Kota Blitar,IDN.11.11_1,nama+tipe
+3573,Jawa Timur,Kota Malang,IDN.11.14_1,nama+tipe
+3574,Jawa Timur,Kota Probolinggo,IDN.11.17_1,nama+tipe
+3575,Jawa Timur,Kota Pasuruan,IDN.11.16_1,nama+tipe
+3576,Jawa Timur,Kota Mojokerto,IDN.11.15_1,nama+tipe
+3577,Jawa Timur,Kota Madiun,IDN.11.13_1,nama+tipe
+3578,Jawa Timur,Kota Surabaya,IDN.11.35_1,nama+tipe
+3579,Jawa Timur,Kota Batu,IDN.11.3_1,nama+tipe
+3601,Banten,Kab. Pandeglang,IDN.4.5_1,nama+tipe
+3602,Banten,Kab. Lebak,IDN.4.4_1,nama+tipe
+3603,Banten,Kab. Tangerang,IDN.4.8_1,nama+tipe
+3604,Banten,Kab. Serang,IDN.4.6_1,nama+tipe
+3671,Banten,Kota Tangerang,IDN.4.3_1,nama+tipe
+3672,Banten,Kota Cilegon,IDN.4.1_1,nama+tipe
+3673,Banten,Kota Serang,IDN.4.2_1,nama+tipe
+3674,Banten,Kota Tangerang Selatan,IDN.4.7_1,nama+tipe
+5101,Bali,Kab. Jembrana,IDN.2.6_1,nama+tipe
+5102,Bali,Kab. Tabanan,IDN.2.9_1,nama+tipe
+5103,Bali,Kab. Badung,IDN.2.1_1,nama+tipe
+5104,Bali,Kab. Gianyar,IDN.2.5_1,nama+tipe
+5105,Bali,Kab. Klungkung,IDN.2.8_1,nama+tipe
+5106,Bali,Kab. Bangli,IDN.2.2_1,nama+tipe
+5107,Bali,Kab. Karang Asem,IDN.2.7_1,nama+tipe
+5108,Bali,Kab. Buleleng,IDN.2.3_1,nama+tipe
+5171,Bali,Kota Denpasar,IDN.2.4_1,nama+tipe
+5201,Nusa Tenggara Barat,Kab. Lombok Barat,IDN.20.4_1,nama+tipe
+5202,Nusa Tenggara Barat,Kab. Lombok Tengah,IDN.20.5_1,nama+tipe
+5203,Nusa Tenggara Barat,Kab. Lombok Timur,IDN.20.6_1,nama+tipe
+5204,Nusa Tenggara Barat,Kab. Sumbawa,IDN.20.10_1,nama+tipe
+5205,Nusa Tenggara Barat,Kab. Dompu,IDN.20.2_1,nama+tipe
+5206,Nusa Tenggara Barat,Kab. Bima,IDN.20.1_1,nama+tipe
+5207,Nusa Tenggara Barat,Kab. Sumbawa Barat,IDN.20.9_1,nama+tipe
+5208,Nusa Tenggara Barat,Kab. Lombok Utara,IDN.20.7_1,nama+tipe
+5271,Nusa Tenggara Barat,Kota Mataram,IDN.20.8_1,nama+tipe
+5272,Nusa Tenggara Barat,Kota Bima,IDN.20.3_1,nama+tipe
+5301,Nusa Tenggara Timur,Kab. Sumba Barat,IDN.21.17_1,nama+tipe
+5302,Nusa Tenggara Timur,Kab. Sumba Timur,IDN.21.19_1,nama+tipe
+5303,Nusa Tenggara Timur,Kab. Kupang,IDN.21.6_1,nama+tipe
+5304,Nusa Tenggara Timur,Kab. Timor Tengah Selatan,IDN.21.20_1,nama+tipe
+5305,Nusa Tenggara Timur,Kab. Timor Tengah Utara,IDN.21.21_1,nama+tipe
+5306,Nusa Tenggara Timur,Kab. Belu,IDN.21.2_1,nama+tipe
+5307,Nusa Tenggara Timur,Kab. Alor,IDN.21.1_1,nama+tipe
+5308,Nusa Tenggara Timur,Kab: Lembata,IDN.21.7_1,nama+tipe
+5309,Nusa Tenggara Timur,Kab. Flores Timur,IDN.21.4_1,nama+tipe
+5310,Nusa Tenggara Timur,Kab. Sikka,IDN.21.15_1,nama+tipe
+5311,Nusa Tenggara Timur,Kab. Ende,IDN.21.3_1,nama+tipe
+5312,Nusa Tenggara Timur,Kab. Ngada,IDN.21.12_1,nama+tipe
+5313,Nusa Tenggara Timur,Kab. Manggarai,IDN.21.10_1,nama+tipe
+5314,Nusa Tenggara Timur,Kab. Rote Ndao,IDN.21.13_1,nama+tipe
+5315,Nusa Tenggara Timur,Kab. Manggarai Barat,IDN.21.8_1,nama+tipe
+5316,Nusa Tenggara Timur,Kab. Sumba Tengah,IDN.21.18_1,nama+tipe
+5317,Nusa Tenggara Timur,Kab. Sumba Barat Daya,IDN.21.16_1,nama+tipe
+5318,Nusa Tenggara Timur,Kab. Nagekeo,IDN.21.11_1,nama+tipe
+5319,Nusa Tenggara Timur,Kab. Manggarai Timur,IDN.21.9_1,nama+tipe
+5320,Nusa Tenggara Timur,Kab. Sabu Raijua,IDN.21.14_1,nama+tipe
+5321,Nusa Tenggara Timur,Kab. Malaka,,
+5371,Nusa Tenggara Timur,Kota Kupang,IDN.21.5_1,nama+tipe
+6101,Kalimantan Barat,Kab. Sambas,IDN.12.10_1,nama+tipe
+6102,Kalimantan Barat,Kab. Bengkayang,IDN.12.1_1,nama+tipe
+6103,Kalimantan Barat,Kab. Landak,IDN.12.7_1,nama+tipe
+6104,Kalimantan Barat,Kab. Mempawah,IDN.12.9_1,manual
+6105,Kalimantan Barat,Kab. Sanggau,IDN.12.11_1,nama+tipe
+6106,Kalimantan Barat,Kab. Ketapang,IDN.12.4_1,nama+tipe
+6107,Kalimantan Barat,Kab. Sintang,IDN.12.14_1,nama+tipe
+6108,Kalimantan Barat,Kab. Kapuas Hulu,IDN.12.2_1,nama+tipe
+6109,Kalimantan Barat,Kab. Sekadau,IDN.12.12_1,nama+tipe
+6110,Kalimantan Barat,Kab. Melawi,IDN.12.8_1,nama+tipe
+6111,Kalimantan Barat,Kab. Kayong Utara,IDN.12.3_1,nama+tipe
+6112,Kalimantan Barat,Kab. Kubu Raya,IDN.12.6_1,nama+tipe
+6171,Kalimantan Barat,Kota Pontianak,IDN.12.5_1,nama+tipe
+6172,Kalimantan Barat,Kota Singkawang,IDN.12.13_1,nama+tipe
+6201,Kalimantan Tengah,Kab. Kota Waringin Barat,IDN.14.7_1,manual
+6202,Kalimantan Tengah,Kab. Kota Waringin Timur,IDN.14.8_1,manual
+6203,Kalimantan Tengah,Kab. Kapuas,IDN.14.5_1,nama+tipe
+6204,Kalimantan Tengah,Kab. Barito Selatan,IDN.14.1_1,nama+tipe
+6205,Kalimantan Tengah,Kab. Barito Utara,IDN.14.3_1,nama+tipe
+6206,Kalimantan Tengah,Kab. Sukamara,IDN.14.14_1,nama+tipe
+6207,Kalimantan Tengah,Kab. Lamandau,IDN.14.9_1,nama+tipe
+6208,Kalimantan Tengah,Kab. Seruyan,IDN.14.13_1,nama+tipe
+6209,Kalimantan Tengah,Kab. Katingan,IDN.14.6_1,nama+tipe
+6210,Kalimantan Tengah,Kab. Pulang Pisau,IDN.14.12_1,nama+tipe
+6211,Kalimantan Tengah,Kab. Gunung Mas,IDN.14.4_1,nama+tipe
+6212,Kalimantan Tengah,Kab. Barito Timur,IDN.14.2_1,nama+tipe
+6213,Kalimantan Tengah,Kab. Murung Raya,IDN.14.10_1,nama+tipe
+6271,Kalimantan Tengah,Kota Palangkaraya,IDN.14.11_1,nama+tipe
+6301,Kalimantan Selatan,Kab. Tanah Laut,IDN.13.12_1,nama+tipe
+6302,Kalimantan Selatan,Kab. Kota Baru,IDN.13.9_1,manual
+6303,Kalimantan Selatan,Kab. Banjar,IDN.13.3_1,nama+tipe
+6304,Kalimantan Selatan,Kab. Barito Kuala,IDN.13.5_1,nama+tipe
+6305,Kalimantan Selatan,Kab. Tapin,IDN.13.13_1,nama+tipe
+6306,Kalimantan Selatan,Kab. Hulu Sungai Selatan,IDN.13.6_1,nama+tipe
+6307,Kalimantan Selatan,Kab. Hulu Sungai Tengah,IDN.13.7_1,nama+tipe
+6308,Kalimantan Selatan,Kab. Hulu Sungai Utara,IDN.13.8_1,nama+tipe
+6309,Kalimantan Selatan,Kab. Tabalong,IDN.13.10_1,nama+tipe
+6311,Kalimantan Selatan,Kab. Tanah Bumbu,IDN.13.11_1,nama+tipe
+6312,Kalimantan Selatan,Kab. Balangan,IDN.13.1_1,nama+tipe
+6371,Kalimantan Selatan,Kota Banjarmasin,IDN.13.4_1,nama+tipe
+6372,Kalimantan Selatan,Kota Banjarbaru,IDN.13.2_1,nama+tipe
+6401,Kalimantan Timur,Kab. Paser,IDN.34.10_1,nama+tipe
+6402,Kalimantan Timur,Kab. Kutai Barat,IDN.34.5_1,nama+tipe
+6403,Kalimantan Timur,Kab. Kutai Kertanegara,IDN.34.6_1,manual
+6404,Kalimantan Timur,Kab. Kutai Timur,IDN.34.7_1,nama+tipe
+6405,Kalimantan Timur,Kab. Berau,IDN.34.2_1,nama+tipe
+6409,Kalimantan Timur,Kab. Penajam Paser Utara,IDN.34.11_1,nama+tipe
+6411,Kalimantan Timur,Kab. Mahakam Hulu,,
+6471,Kalimantan Timur,Kota Balikpapan,IDN.34.1_1,nama+tipe
+6472,Kalimantan Timur,Kota Samarinda,IDN.34.12_1,nama+tipe
+6474,Kalimantan Timur,Kota Bontang,IDN.34.3_1,nama+tipe
+6501,Kalimantan Utara,Kab. Malinau,IDN.35.8,nama+tipe
+6502,Kalimantan Utara,Kab. Bulungan,IDN.35.4,nama+tipe
+6503,Kalimantan Utara,Kab. Tana Tidung,IDN.35.13,nama+tipe
+6504,Kalimantan Utara,Kab Nunukan,IDN.35.9,nama+tipe
+6571,Kalimantan Utara,Kota Tarakan,IDN.35.14,manual
+7101,Sulawesi Utara,Kab. Bolaang Mongondow,IDN.29.5_1,nama+tipe
+7102,Sulawesi Utara,Kab. Minahasa,IDN.29.13_1,nama+tipe
+7103,Sulawesi Utara,Kab. Kepulauan Sangihe,IDN.29.6_1,nama+tipe
+7104,Sulawesi Utara,Kab. Kepulauan Talaud,IDN.29.7_1,nama+tipe
+7105,Sulawesi Utara,Kab. Minahasa Selatan,IDN.29.10_1,nama+tipe
+7106,Sulawesi Utara,Kab. Minahasa Utara,IDN.29.12_1,nama+tipe
+7107,Sulawesi Utara,Kab. Bolaang Mongondow Utara,IDN.29.4_1,nama+tipe
+7108,Sulawesi Utara,Kab. Siau Tagulandang Biaro,IDN.29.14_1,nama+tipe
+7109,Sulawesi Utara,Kab. Minahasa Tenggara,IDN.29.11_1,nama+tipe
+7110,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,IDN.29.2_1,nama+tipe
+7111,Sulawesi Utara,Kab. Bolaang Mongondow Timur,IDN.29.3_1,nama+tipe
+7171,Sulawesi Utara,Kota Manado,IDN.29.9_1,nama+tipe
+7172,Sulawesi Utara,Kota Bitung,IDN.29.1_1,nama+tipe
+7173,Sulawesi Utara,Kota Tomohon,IDN.29.15_1,nama+tipe
+7174,Sulawesi Utara,Kotamobagu,IDN.29.8_1,manual
+7201,Sulawesi Tengah,Kab. Banggai Kepulauan,IDN.27.1_1,nama+tipe
+7202,Sulawesi Tengah,Kab. Banggai,IDN.27.2_1,nama+tipe
+7203,Sulawesi Tengah,Kab. Morowali,IDN.27.5_1,nama+tipe
+7204,Sulawesi Tengah,Kab. Poso,IDN.27.8_1,nama+tipe
+7205,Sulawesi Tengah,Kab. Donggala,IDN.27.4_1,nama+tipe
+7206,Sulawesi Tengah,Kab. Toli-Toli,IDN.27.11_1,nama+tipe
+7207,Sulawesi Tengah,Kab. Buol,IDN.27.3_1,nama+tipe
+7208,Sulawesi Tengah,Kab. Parigi Moutong,IDN.27.7_1,nama+tipe
+7209,Sulawesi Tengah,Kab. Tojo Una-una,IDN.27.10_1,nama+tipe
+7210,Sulawesi Tengah,Kab. Sigi,IDN.27.9_1,nama+tipe
+7211,Sulawesi Tengah,Kab. Banggai Laut,,
+7212,Sulawesi Tengah,Kab. Morowali Utara,,
+7271,Sulawesi Tengah,Kota Palu,IDN.27.6_1,nama+tipe
+7301,Sulawesi Selatan,Kab. Kepulauan Selayar,IDN.26.8_1,nama+tipe
+7302,Sulawesi Selatan,Kab. Bulukumba,IDN.26.4_1,nama+tipe
+7303,Sulawesi Selatan,Kab. Bantaeng,IDN.26.1_1,nama+tipe
+7304,Sulawesi Selatan,Kab. Jeneponto,IDN.26.7_1,nama+tipe
+7305,Sulawesi Selatan,Kab. Takalar,IDN.26.21_1,nama+tipe
+7306,Sulawesi Selatan,Kab. Gowa,IDN.26.6_1,nama+tipe
+7307,Sulawesi Selatan,Kab. Sinjai,IDN.26.19_1,nama+tipe
+7308,Sulawesi Selatan,Kab. Maros,IDN.26.13_1,nama+tipe
+7309,Sulawesi Selatan,Kab. Pangkajene dan Kepulauan,IDN.26.15_1,nama+tipe
+7310,Sulawesi Selatan,Kab. Barru,IDN.26.2_1,nama+tipe
+7311,Sulawesi Selatan,Kab. Bone,IDN.26.3_1,nama+tipe
+7312,Sulawesi Selatan,Kab. Soppeng,IDN.26.20_1,nama+tipe
+7313,Sulawesi Selatan,Kab. Wajo,IDN.26.24_1,nama+tipe
+7314,Sulawesi Selatan,Kab. Sidenreng Rappang,IDN.26.18_1,nama+tipe
+7315,Sulawesi Selatan,Kab. Pinrang,IDN.26.17_1,nama+tipe
+7316,Sulawesi Selatan,Kab. Enrekang,IDN.26.5_1,nama+tipe
+7317,Sulawesi Selatan,Kab. Luwu,IDN.26.11_1,nama+tipe
+7318,Sulawesi Selatan,Kab. Tana Toraja,IDN.26.22_1,nama+tipe
+7322,Sulawesi Selatan,Kab. Luwu Utara,IDN.26.10_1,nama+tipe
+7325,Sulawesi Selatan,Kab. Luwu Timur,IDN.26.9_1,nama+tipe
+7326,Sulawesi Selatan,Kab. Toraja Utara,IDN.26.23_1,nama+tipe
+7371,Sulawesi Selatan,Kota Makassar,IDN.26.12_1,nama+tipe
+7372,Sulawesi Selatan,Kota Pare-Pare,IDN.26.16_1,nama+tipe
+7373,Sulawesi Selatan,Kota Palopo,IDN.26.14_1,nama+tipe
+7401,Sulawesi Tenggara,Kab. Buton,IDN.28.4_1,nama+tipe
+7402,Sulawesi Tenggara,Kab. Muna,IDN.28.11_1,nama+tipe
+7403,Sulawesi Tenggara,Kab. Konawe,IDN.28.10_1,nama+tipe
+7404,Sulawesi Tenggara,Kab. Kolaka,IDN.28.7_1,nama+tipe
+7405,Sulawesi Tenggara,Kab. Konawe Selatan,IDN.28.8_1,nama+tipe
+7406,Sulawesi Tenggara,Kab. Bombana,IDN.28.2_1,nama+tipe
+7407,Sulawesi Tenggara,Kab. Wakatobi,IDN.28.12_1,nama+tipe
+7408,Sulawesi Tenggara,Kab. Kolaka Utara,IDN.28.6_1,nama+tipe
+7409,Sulawesi Tenggara,Kab. Buton Utara,IDN.28.3_1,nama+tipe
+7410,Sulawesi Tenggara,Kab. Konawe Utara,IDN.28.9_1,nama+tipe
+7411,Sulawesi Tenggara,Kab. Kolaka Timur,,
+7412,Sulawesi Tenggara,Kab. Konawe Kepulauan,,
+7413,Sulawesi Tenggara,Kab. Muna Barat,,
+7414,Sulawesi Tenggara,Kab. Buton Tengah,,
+7415,Sulawesi Tenggara,Kab. Buton Selatan,,
+7471,Sulawesi Tenggara,Kota Kendari,IDN.28.5_1,nama+tipe
+7472,Sulawesi Tenggara,Kota Bau Bau,IDN.28.1_1,nama+tipe
+7501,Gorontalo,Kab. Boalemo,IDN.6.1_1,nama+tipe
+7502,Gorontalo,Kab. Gorontalo,IDN.6.5_1,nama+tipe
+7503,Gorontalo,Kab. Pohuwato,IDN.6.7_1,nama+tipe
+7504,Gorontalo,Kab. Bone Bolango,IDN.6.2_1,nama+tipe
+7505,Gorontalo,Kab. Gorontalo Utara,IDN.6.4_1,nama+tipe
+7571,Gorontalo,Kota Gorontalo,IDN.6.6_1,nama+tipe
+7601,Sulawesi Barat,Kab. Majene,IDN.25.1_1,nama+tipe
+7602,Sulawesi Barat,Kab. Polewali Mandar,IDN.25.5_1,nama+tipe
+7603,Sulawesi Barat,Kab. Mamasa,IDN.25.2_1,nama+tipe
+7604,Sulawesi Barat,Kab. Mamuju,IDN.25.4_1,nama+tipe
+7605,Sulawesi Barat,Kab. Mamuju Utara/Kab. Pasangkayu,IDN.25.3_1,manual
+7606,Sulawesi Barat,Kab. Mamuju Tengah,,
+8101,Maluku,Kab. Maluku Tenggara Barat,IDN.19.7_1,nama+tipe
+8102,Maluku,Kab. Maluku Tenggara,IDN.19.8_1,nama+tipe
+8103,Maluku,Kab. Maluku Tengah,IDN.19.6_1,nama+tipe
+8104,Maluku,Kab. Buru,IDN.19.3_1,nama+tipe
+8105,Maluku,Kab. Kepulauan Aru,IDN.19.4_1,nama+tipe
+8106,Maluku,Kab. Seram Bagian Barat,IDN.19.9_1,nama+tipe
+8107,Maluku,Kab. Seram Bagian Timur,IDN.19.10_1,nama+tipe
+8108,Maluku,Kab. Maluku Barat Daya,IDN.19.5_1,nama+tipe
+8109,Maluku,Kab. Buru Selatan,IDN.19.2_1,nama+tipe
+8171,Maluku,Kota Ambon,IDN.19.1_1,nama+tipe
+8172,Maluku,Kota Tual,IDN.19.11_1,nama+tipe
+8201,Maluku Utara,Kab. Halmahera Barat,IDN.18.1_1,nama+tipe
+8202,Maluku Utara,Kab. Halmahera Tengah,IDN.18.3_1,nama+tipe
+8203,Maluku Utara,Kab. Kepulauan Sula,IDN.18.6_1,nama+tipe
+8204,Maluku Utara,Kab. Halmahera Selatan,IDN.18.2_1,nama+tipe
+8205,Maluku Utara,Kab. Halmahera Utara,IDN.18.5_1,nama+tipe
+8206,Maluku Utara,Kab. Halmahera Timur,IDN.18.4_1,nama+tipe
+8207,Maluku Utara,Kab. Pulau Morotai,IDN.18.7_1,nama+tipe
+8208,Maluku Utara,Kab. Pulau Taliabu,,
+8271,Maluku Utara,Kota Ternate,IDN.18.8_1,nama+tipe
+8272,Maluku Utara,Kota Tidore Kepulauan,IDN.18.9_1,nama+tipe
+9101,Papua Barat,Kab. Fak-Fak,IDN.22.1_1,nama+tipe
+9102,Papua Barat,Kab. Kaimana,IDN.22.2_1,nama+tipe
+9103,Papua Barat,Kab. Teluk Wondama,IDN.22.11_1,nama+tipe
+9104,Papua Barat,Kab. Teluk Bintuni,IDN.22.10_1,nama+tipe
+9105,Papua Barat,Kab. Manokwari,IDN.22.4_1,nama+tipe
+9111,Papua Barat,Kab. Manokwari Selatan,,
+9112,Papua Barat,Kab. Pegunungan Arfak,,
+9201,Papua Barat,Kab. Raja Ampat,IDN.22.6_1,nama+tipe
+9202,Papua Barat,Kab. Sorong,IDN.22.8_1,nama+tipe
+9203,Papua Barat,Kab. Sorong Selatan,IDN.22.7_1,nama+tipe
+9204,Papua Barat,Kab. Maybrat,IDN.22.5_1,nama+tipe
+9205,Papua Barat,Kab. Tambrauw,IDN.22.9_1,nama+tipe
+9271,Papua Barat,Kota Sorong,IDN.22.3_1,nama+tipe
+9403,Papua,Kab. Jayapura,IDN.23.7_1,nama+tipe
+9408,Papua,Kab. Kepulauan Yapen,IDN.23.10_1,nama+tipe
+9409,Papua,Kab. Biak Numfor,IDN.23.2_1,nama+tipe
+9417,Papua,Kab. Peg. Bintang,,
+9419,Papua,Kab. Sarmi,IDN.23.24_1,nama+tipe
+9420,Papua,Kab. Keerom,IDN.23.9_1,nama+tipe
+9426,Papua,Kab. Waropen,IDN.23.27_1,nama+tipe
+9427,Papua,Kab. Supiori,IDN.23.25_1,nama+tipe
+9428,Papua,Kab.Mamberamo Raya,IDN.23.13_1,nama+tipe
+9437,Papua,Kab. Yapen Waropen,,
+9471,Papua,Kota Jayapura,IDN.23.11_1,nama+tipe
+9501,Papua,Kab. Merauke,IDN.23.16_1,nama+tipe
+9502,Papua,Kab. Boven Digoel,IDN.23.3_1,nama+tipe
+9503,Papua,Kab. Mappi,IDN.23.15_1,nama+tipe
+9504,Papua,Kab. Asmat,IDN.23.1_1,nama+tipe
+9601,Papua,Kab. Mimika,IDN.23.17_1,nama+tipe
+9602,Papua,Kab. Dogiyai,IDN.23.5_1,nama+tipe
+9603,Papua,Kab. Deiyai,IDN.23.4_1,nama+tipe
+9604,Papua,Kab. Nabire,IDN.23.18_1,nama+tipe
+9605,Papua,Kab. Paniai,IDN.23.20_1,nama+tipe
+9606,Papua,Kab. Intan Jaya,IDN.23.6_1,nama+tipe
+9607,Papua,Kab. Puncak,IDN.23.23_1,nama+tipe
+9608,Papua,Kab. Puncak Jaya,IDN.23.22_1,nama+tipe
+9701,Papua,Kab. Nduga,IDN.23.19_1,nama+tipe
+9702,Papua,Kab. Jayawijaya,IDN.23.8_1,nama+tipe
+9703,Papua,Kab. Lanny Jaya,IDN.23.12_1,nama+tipe
+9704,Papua,Kab. Tolikara,IDN.23.26_1,nama+tipe
+9705,Papua,Kab. Mamberamo Tengah,IDN.23.14_1,nama+tipe
+9706,Papua,Kab. Yalimo,IDN.23.29_1,nama+tipe
+9707,Papua,Kab. Yahukimo,IDN.23.28_1,nama+tipe
+9708,Papua Pegunungan,Kab. Pegunungan Bintang,IDN.23.21_1,nama+tipe

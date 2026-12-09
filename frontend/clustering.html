@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clustering GMM | RIMPANG</title>
+  <link rel="icon" href="img/rimpang-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar"></header>
+
+<main class="tata">
+  <aside class="kartu panel-param">
+    <h2>Parameter Clustering</h2>
+
+    <div class="grup-label">Fitur (pilih minimal 2)</div>
+    <div id="daftar-fitur"></div>
+    <div class="dua-tombol">
+      <button class="tombol garis kecil" id="btn-semua">Pilih semua</button>
+      <button class="tombol garis kecil" id="btn-meteo">Hanya meteorologi</button>
+    </div>
+    <button class="tombol garis kecil lebar" id="btn-signifikan">Pakai Variabel Signifikan</button>
+
+    <div class="grup-label">Jumlah klaster (K)</div>
+    <select id="pilih-k"><option value="">Otomatis (BIC terkecil)</option></select>
+
+    <button class="tombol penuh" id="btn-jalankan">Jalankan GMM</button>
+    <div class="status" id="status"></div>
+  </aside>
+
+  <section class="kolom">
+    <div class="kartu">
+      <h2>Peta Klaster</h2>
+      <p class="sub" id="sub-peta">–</p>
+      <div class="peta-bungkus">
+        <div class="peta" id="peta"></div>
+        <div class="catatan-peta">Klik wilayah untuk melihat detailnya</div>
+      </div>
+    </div>
+
+    <div class="baris empat">
+      <div class="metrik"><div class="nama">Jumlah klaster (K)</div><div class="nilai" id="m-k">–</div><div class="ket" id="m-k-ket"></div></div>
+      <div class="metrik"><div class="nama">BIC</div><div class="nilai" id="m-bic">–</div></div>
+      <div class="metrik"><div class="nama">Silhouette Score</div><div class="nilai" id="m-sil">–</div></div>
+      <div class="metrik"><div class="nama">Davies-Bouldin Index</div><div class="nilai" id="m-dbi">–</div></div>
+    </div>
+
+    <div class="kartu">
+      <h2>Observasi Klaster</h2>
+      <ul class="label-tipe" id="observasi"></ul>
+    </div>
+
+    <div class="baris dua-rata">
+      <div class="kartu">
+        <h2>Rata-rata per Klaster (2018–2025)</h2>
+        <div class="tabel-bungkus" style="margin-top:8px"><table id="tabel-profil"></table></div>
+      </div>
+      <div class="kartu">
+        <div class="kepala-kartu">
+          <h2 id="judul-grafik">Tren Tahunan per Klaster</h2>
+          <select class="mini-select" id="pilih-tren"></select>
+        </div>
+        <div class="toggle" id="jenis-grafik" style="margin-top:8px">
+          <button data-jenis="garis" class="aktif">Line graph</button>
+          <button data-jenis="boxplot">Boxplot</button>
+        </div>
+        <div class="grafik" style="margin-top:8px"><canvas id="grafik-tren"></canvas></div>
+        <p class="catatan" id="catatan-grafik"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="vendor/chartjs-chart-boxplot.umd.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/clustering.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | RIMPANG</title>
+  <link rel="icon" href="img/rimpang-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar"></header>
+
+<main class="kolom" style="max-width:960px">
+  <div class="kartu">
+    <h2>Tentang RIMPANG</h2>
+    <p><b>RIMPANG</b> (Dashboard Analitik Meteorologi dan Panen Jahe) dibuat untuk skripsi <i>Analisis Data Meteorologi dan Panen Jahe Menggunakan Clustering
+      Gaussian Mixture Model dan Panel Regression</i>. Isinya mencakup 2 analisis utama:</p>
+    <ul class="interpretasi">
+      <li><b>Clustering GMM</b> mengelompokkan kabupaten/kota berdasarkan pola meteorologi dan hasil panen jahe
+        per tahun 2018–2025.</li>
+      <li><b>Regresi panel</b> melihat relasi statistik tiap variabel meteorologi dengan produksi dan luas panen jahe baik secara nasional atau per klaster.</li>
+    </ul>
+    <p class="catatan">Semua hasil menunjukkan relasi statistik, bukan bukti sebab-akibat.</p>
+  </div>
+
+  <div class="kartu">
+    <h2>Sumber Data</h2>
+    <p class="sub">Data default aplikasi: tahun 2018–2025.</p>
+    <div class="tabel-bungkus" style="margin-top:10px">
+      <table>
+        <thead><tr><th>Data</th><th>Sumber</th></tr></thead>
+        <tbody>
+          <tr><td><b>Data meteorologi</b><br><span class="catatan">suhu, kelembapan, curah hujan, radiasi, kelembapan tanah</span></td>
+            <td>Reanalisis ERA5-Land (dan ERA5 untuk wilayah yang tidak tercakup) dari Copernicus Climate Change Service (C3S),
+              diambil melalui <a href="https://open-meteo.com/en/docs" target="_blank">Open-Meteo</a> Historical Weather API.
+              Weather data by Open-Meteo.com, lisensi <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>.
+              Mengandung informasi Copernicus Climate Change Service yang telah dimodifikasi.</td></tr>
+          <tr><td><b>Produksi dan luas panen jahe</b></td>
+            <td>Basis Data Statistik Pertanian (BDSP), Kementerian Pertanian Republik Indonesia.</td></tr>
+          <tr><td><b>Batas wilayah kabupaten/kota</b></td>
+            <td><a href="https://gadm.org/download_country.html" target="_blank">GADM</a> versi 4.1 (level 2), untuk keperluan akademik non-komersial.</td></tr>
+          <tr><td><b>Logo</b></td>
+            <td>Logo RIMPANG menggunakan huruf <a href="https://github.com/tokotype/PlusJakartaSans" target="_blank">Plus Jakarta Sans</a>
+              (Tokotype).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="kartu">
+    <h2>Teknologi</h2>
+    <p class="sub">Alat yang dipakai untuk membangun RIMPANG.</p>
+    <table class="tabel-tek">
+      <tr><th>Backend</th><td>Python, FastAPI (server &amp; API)</td></tr>
+      <tr><th>Olah data</th><td>pandas, NumPy</td></tr>
+      <tr><th>Clustering</th><td>scikit-learn (GMM, Z-score, Silhouette, DBI)</td></tr>
+      <tr><th>Regresi panel</th><td>linearmodels (FEM &amp; REM), SciPy (uji Hausman)</td></tr>
+      <tr><th>Frontend</th><td>HTML, CSS, JavaScript</td></tr>
+      <tr><th>Peta &amp; grafik</th><td>Leaflet (peta klaster), Chart.js (tren tahunan) dan plugin chartjs-chart-boxplot (boxplot)</td></tr>
+    </table>
+  </div>
+
+  <div class="kartu">
+    <h2>Pembuat</h2>
+    <p class="sub">Teknik Informatika, Fakultas Teknologi Informasi, Universitas Tarumanagara.</p>
+    <div class="baris tiga">
+      <div class="orang">
+        <div class="foto"><span>RE</span><img src="img/foto/raymond.jpg" alt="" onerror="this.remove()"></div>
+        <b>Raymond Euginio Kent Sanjaya</b>
+        <span>535230044</span>
+        <span class="peran">Penulis &amp; pengembang</span>
+      </div>
+      <div class="orang">
+        <div class="foto"><span>TH</span><img src="img/foto/teny.jpg" alt="" onerror="this.remove()"></div>
+        <b>Teny Handhayani, S.Kom., M.Kom., Ph.D.</b>
+        <span class="peran">Dosen Pembimbing Utama</span>
+      </div>
+      <div class="orang">
+        <div class="foto"><span>IL</span><img src="img/foto/irvan.jpg" alt="" onerror="this.remove()"></div>
+        <b>Irvan Lewenusa, S.Kom., M.Kom.</b>
+        <span class="peran">Dosen Pembimbing Kedua</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+</body>
+</html>
